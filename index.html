@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Akhila Badiginchala Portfolio</title>
+
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+<div class="main-container">
+
+  <!-- LEFT PROFILE CARD -->
+  <aside class="profile-card">
+    <img src="profilepic.jpeg" class="profile-img" alt="Profile Photo">
+    <h2>Akhila Badiginchala</h2>
+    <span class="role">B.Tech Final Year Student</span>
+
+    <div class="divider"></div>
+
+    <div class="info">
+      <p><strong>Email</strong><br>akhilab270@gmail.com</p>
+      <p><strong>Phone</strong><br>+91 9110721659</p>
+      <p><strong>Location</strong><br>Tadipatri, Andhra Pradesh, India</p>
+    </div>
+  </aside>
+
+  <!-- RIGHT CONTENT -->
+  <main class="content-card">
+
+    <!-- NAV -->
+    <nav class="tabs">
+      <a class="tab-link active" onclick="showTab('about', this)">About</a>
+      <a class="tab-link" onclick="showTab('resume', this)">Resume</a>
+      <a class="tab-link" onclick="showTab('portfolio', this)">Portfolio</a>
+      <a class="tab-link" onclick="showTab('contact', this)">Contact</a>
+    </nav>
+
+    <!-- ABOUT -->
+    <section id="about" class="tab-section active">
+      <h1>About Me</h1>
+      <div class="line"></div>
+
+      <p style="text-align: justify;">
+       I’m Badiginchala Akhila, a Computer Science and Engineering undergraduate at G. Pulla Reddy Engineering College, Kurnool, with a strong academic background and a keen interest in software development and problem solving. With hands-on experience in Java, C, SQL, HTML, CSS, and Git & GitHub, I enjoy building efficient applications and strengthening my analytical and programming skills through practical learning. My experience includes training as a Java Trainee at Six Phrase, where I worked on Java-based applications such as an Employee Database and an LRU Cache with Expiry, applying core Java concepts to improve functionality and performance. I have also completed projects including a Smart Resume Analyser, developed using Core Java, Java Swing, and Apache PDFBox, and a Brain Tumour Detection system using Convolutional Neural Networks, where I achieved high classification accuracy through effective preprocessing and model optimisation. Alongside academics, I have served as a Student Coordinator in the Training and Placement Cell, organizing recruitment processes, placement readiness programs, and alumni interactions while leading and coordinating a large team. Recognized through certifications from Infosys Springboard and the Wadhwani Foundation, and for my performance in communication competitions, I am committed to continuous learning and aspire to grow into a skilled engineer who contributes meaningfully to innovative and impactful software solutions.
+       </p>
+
+      <h2>What I’m Doing</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>Student Coordinator – T&P Cell</h3>
+          <p>I coordinate recruitment drives, alumni meets, and student engagement activities while strengthening connections between recruiters and students. I also design placement brochures and support event planning to create impactful campus experiences.
+          </p>    </div>
+
+        <div class="card">
+          <h3>Major Project – Brain Tumour Detection</h3>
+          <p>Built a CNN-based model to classify brain MRI images into tumour and non-tumour categories. Applied image preprocessing using OpenCV and optimized training with backpropagation and gradient descent. Achieved 92% classification accuracy.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESUME -->
+    <section id="resume" class="tab-section">
+      <h1>Resume</h1>
+      <div class="line"></div>
+
+      <div class="resume-download">
+    <a href="Akhila_Resume.pdf" target="_blank">
+      Download Resume
+    </a>
+  </div>
+
+      <h2>Education</h2>
+      <ul>
+        <li><strong>B.Tech CSE</strong> – G. Pulla Reddy Engineering College (2022–2026)<br>CGPA: 9.23</li> <br>
+        <li><strong>Intermediate (MPC)</strong> – J.C.N.R.M Junior College<br>Percentage: 98%</li>
+      </ul>
+
+      <h2>Skills</h2>
+      <p><strong>Programming:</strong> Java, C, SQL</p>
+      <p><strong>Web:</strong> HTML, CSS</p>
+      <p><strong>Tools:</strong> Git, GitHub</p>
+
+      <h2>Achievements</h2>
+      <ul>
+        <li>Infosys Springboard – Java Certification</li> <br>
+        <li>Wadhwani Foundation – Employability Skills</li> <br>
+        <li>Winner – War of Words (2023)</li><br>
+      </ul>
+    </section>
+
+    <!-- PORTFOLIO -->
+    <section id="portfolio" class="tab-section">
+      <h1>Portfolio</h1>
+      <div class="line"></div>
+
+      <h2>Experience</h2>
+      <p><strong>Trainee – Six Phrase</strong><br>
+       
+● Trained in Java programming with hands-on coding experience <br>
+● Developed Java applications on Employee Database and LRU Cache with Expiry, applying core Java
+concepts to enhance functionality and efficiency</p>
+
+      <h2>Projects</h2>
+      <ul>
+        <li><strong>Smart Resume Analyser</strong> – Java Swing, Apache PDFBox</li>
+        <p style="text-align: justify;"> Developed a desktop-based application using Core Java and Java Swing to parse PDF resumes and perform keyword-based skill matching. Integrated Apache PDFBox for efficient text extraction from resumes. Designed an intuitive GUI to display matched and missing skills clearly. The system improves resume screening efficiency and is scalable for future web deployment</p>
+        <li><strong>Brain Tumour Detection using CNN</strong> – 92% accuracy</li>
+        <p style="text-align: justify;">Designed and implemented a Convolutional Neural Network (CNN) to classify MRI brain images into tumour and non-tumour categories. Applied image preprocessing techniques using OpenCV, including grayscale conversion, resizing, and ROI extraction. Optimized training using backpropagation and gradient descent. Achieved an overall classification accuracy of 92%, demonstrating effective model performance</p>
+      </ul>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="tab-section">
+      <h1>Contact</h1>
+      <div class="line"></div>
+
+      <p><strong>Mobile:</strong> +91 9110721659</p>
+      <p><strong>Email:</strong> akhilab270@gmail.com</p>
+      <p><strong>LinkedIn:</strong> linkedin.com/in/akhila-badiginchala</p>
+    </section>
+
+  </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
